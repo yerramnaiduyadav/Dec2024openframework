@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Opencart App Test Regression Suite]]" guice-stage="DEVELOPMENT" verbose="4">
+  <test thread-count="5" name="Login Page Test(failed)(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.opencart.tests.LoginPageTest">
+        <methods>
+          <include name="setup"/>
+          <include name="ForgotPwdLinkexistTest"/>
+          <include name="LoginpageTitleTest"/>
+          <include name="doLoginTest"/>
+          <include name="LoginPageUrlTest"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
+    </classes>
+  </test> <!-- Login Page Test(failed)(failed) -->
+  <test thread-count="5" name="Accounts Page Test(failed)(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.opencart.tests.AccountsPageTest">
+        <methods>
+          <include name="accPageTitleTest"/>
+          <include name="accPageheadersTest"/>
+          <include name="accPageSetup"/>
+          <include name="setup"/>
+          <include name="accPageURLTest"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.AccountsPageTest -->
+    </classes>
+  </test> <!-- Accounts Page Test(failed)(failed) -->
+  <test thread-count="5" name="Search Test(failed)(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.opencart.tests.SearchTest">
+        <methods>
+          <include name="searchTest"/>
+          <include name="setup"/>
+          <include name="searchSetup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.SearchTest -->
+    </classes>
+  </test> <!-- Search Test(failed)(failed) -->
+  <test thread-count="5" name="ProductInfo Page Test(failed)(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.opencart.tests.ProductInfoPageTest">
+        <methods>
+          <include name="productInfoSetup"/>
+          <include name="setup"/>
+          <include name="poductInfoTest"/>
+          <include name="poductHeaderTest"/>
+          <include name="poductImagecountTest"/>
+          <include name="poducctCsvDataTest"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.ProductInfoPageTest -->
+    </classes>
+  </test> <!-- ProductInfo Page Test(failed)(failed) -->
+  <test thread-count="5" name="Register Page Test(failed)(failed)" verbose="4">
+    <classes>
+      <class name="com.qa.opencart.tests.RegisterPageTest">
+        <methods>
+          <include name="registerSetup"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="userRegisterTest"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.RegisterPageTest -->
+    </classes>
+  </test> <!-- Register Page Test(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Opencart App Test Regression Suite]] -->
